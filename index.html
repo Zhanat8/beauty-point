@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0b">
+<title>Beauty Point — студия красоты</title>
+<meta name="description" content="Beauty Point, студия красоты. Окрашивание, стрижки, восстановление волос, маникюр, педикюр, брови.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a href="#hero" class="logo" aria-label="Beauty Point">
+    <span class="logo__b">BEA<i>U</i>TY</span><span class="logo__p">POINT</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Основное меню">
+    <a href="#services"><small>01</small>Услуги</a>
+    <a href="#deals"><small>02</small>Выгодно</a>
+    <a href="#steps"><small>03</small>Как попасть</a>
+    <a href="#contacts"><small>04</small>Время работы</a>
+    <div class="nav__foot">
+      <a class="btn" href="#services">Услуги и цены</a>
+      <span>Работаем до 21:00</span>
+    </div>
+  </nav>
+  <a class="btn btn--sm" href="#services">Цены</a>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  <i class="progress" id="progress" aria-hidden="true"></i>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="slash" aria-hidden="true"></div>
+  <div class="dot" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="hero__kicker reveal">Студия красоты</p>
+  <h1 class="hero__title">
+    <span class="line"><span>Волосы,</span></span>
+    <span class="line"><span>ногти,</span></span>
+    <span class="line"><span class="mark">брови.</span></span>
+  </h1>
+  <div class="hero__bottom">
+    <p class="hero__lead reveal">Одна точка, где всё делают аккуратно и без суеты: от мужской стрижки до сложного окрашивания и холодного восстановления.</p>
+    <div class="hero__cta reveal">
+      <a class="btn" href="#services">Услуги и цены</a>
+      <a class="btn btn--ghost" href="#deals">Выгодные предложения</a>
+    </div>
+  </div>
+  <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+      <text><textPath href="#c">рейтинг 4,8 · рейтинг 4,8 · рейтинг 4,8 · </textPath></text></svg>
+    <b>4,8</b>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Окрашивание</span><span>Стрижки</span><span>Маникюр</span><span>Педикюр</span><span>Брови</span><span>Восстановление</span><span>Контуринг</span><span>AirTouch</span>
+    <span>Окрашивание</span><span>Стрижки</span><span>Маникюр</span><span>Педикюр</span><span>Брови</span><span>Восстановление</span><span>Контуринг</span><span>AirTouch</span>
+  </div>
+</div>
+
+<!-- FACTS -->
+<section class="facts" aria-label="Коротко о студии">
+  <div class="facts__item"><b>4,8</b><span>рейтинг</span></div>
+  <div class="facts__item"><b>15</b><span>услуг в прайсе</span></div>
+  <div class="facts__item"><b>21:00</b><span>работаем до</span></div>
+  <div class="facts__item"><b>3</b><span>фикс-цены со скидкой</span></div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="sec-head">
+    <span class="num">01</span>
+    <h2>Услуги<br>и цены</h2>
+    <p>Цены ориентировочные: точную стоимость мастер назовёт по длине и состоянию волос.</p>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Категории услуг">
+    <button class="tab is-on" data-tab="hair" role="tab" aria-selected="true">Окрашивание</button>
+    <button class="tab" data-tab="care" role="tab" aria-selected="false">Стрижки и уход</button>
+    <button class="tab" data-tab="nails" role="tab" aria-selected="false">Ногти</button>
+    <button class="tab" data-tab="brows" role="tab" aria-selected="false">Брови</button>
+  </div>
+
+  <div class="panels">
+    <ul class="list is-on" id="hair">
+      <li><span class="n">Окрашивание в один тон</span><i></i><span class="p">от 2 000 ₽</span></li>
+      <li><span class="n">Окрашивание корней</span><i></i><span class="p">от 2 000 ₽</span></li>
+      <li><span class="n">Скрытое окрашивание</span><i></i><span class="p">от 3 300 ₽</span></li>
+      <li><span class="n">Мелирование</span><i></i><span class="p">от 3 000 ₽</span></li>
+      <li><span class="n">Контуринг</span><i></i><span class="p">от 2 900 ₽</span></li>
+      <li><span class="n">Эффект «Стрелка» <em>лисий эффект</em></span><i></i><span class="p">3 300 ₽</span></li>
+      <li><span class="n">Эффект «Американка» <em>рваный край</em></span><i></i><span class="p">3 500 ₽</span></li>
+      <li><span class="n">Сложное окрашивание</span><i></i><span class="p"><s>9 900</s> 6 500 ₽</span></li>
+      <li><span class="n">AirTouch</span><i></i><span class="p"><s>11 900</s> 8 500 ₽</span></li>
+    </ul>
+    <ul class="list" id="care">
+      <li><span class="n">Стрижка женская</span><i></i><span class="p">от 1 100 ₽</span></li>
+      <li><span class="n">Холодное восстановление волос</span><i></i><span class="p">3 500 – 8 500 ₽</span></li>
+      <li><span class="n">Мытьё головы + сушка феном</span><i></i><span class="p">900 ₽</span></li>
+      <li class="note">Мужские и детские стрижки — уточняйте у администратора.</li>
+    </ul>
+    <ul class="list" id="nails">
+      <li><span class="n">Маникюр 4 в 1</span><i></i><span class="p">2 500 ₽</span></li>
+      <li><span class="n">Комбо: маникюр + педикюр</span><i></i><span class="p"><s>4 900</s> 4 500 ₽</span></li>
+      <li class="note">Дизайн и художественная роспись ногтей — по договорённости с мастером.</li>
+    </ul>
+    <ul class="list" id="brows">
+      <li><span class="n">Ламинирование бровей + коррекция <em>без окрашивания</em></span><i></i><span class="p">1 900 ₽</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- DEALS -->
+<section class="deals" id="deals">
+  <div class="sec-head sec-head--dark">
+    <span class="num">02</span>
+    <h2>Фикс-цены,<br>которые выгоднее</h2>
+  </div>
+  <div class="cards">
+    <article class="card card--a">
+      <span class="tag">−3 400 ₽</span>
+      <h3>Сложное окрашивание</h3>
+      <p class="price"><s>9 900</s><b>6 500 ₽</b></p>
+      <p>Фиксированная цена на сложную работу — без пересчёта по граммам.</p>
+    </article>
+    <article class="card card--b">
+      <span class="tag">−3 400 ₽</span>
+      <h3>AirTouch</h3>
+      <p class="price"><s>11 900</s><b>8 500 ₽</b></p>
+      <p>Воздушный переход цвета с мягким отрастанием.</p>
+    </article>
+    <article class="card card--c">
+      <span class="tag">−400 ₽</span>
+      <h3>Маникюр + педикюр</h3>
+      <p class="price"><s>4 900</s><b>4 500 ₽</b></p>
+      <p>Руки и ноги за один визит.</p>
+    </article>
+  </div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+</section>
+
+<!-- STEPS -->
+<section class="steps" id="steps">
+  <div class="sec-head">
+    <span class="num">03</span>
+    <h2>Как<br>попасть к нам</h2>
+  </div>
+  <ol>
+    <li><b>Выберите услугу</b><span>Посмотрите прайс выше. Если не уверены, что именно нужно, мастер подскажет на месте.</span></li>
+    <li><b>Запишитесь у администратора</b><span>Администратор подберёт удобное время и мастера.</span></li>
+    <li><b>Приходите</b><span>Работаем до 21:00.</span></li>
+  </ol>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts" id="contacts">
+  <div class="contacts__big">
+    <p class="kicker">Время работы</p>
+    <p class="phone">Работаем<br>до 21:00</p>
+  </div>
+  <div class="contacts__info">
+    <div class="contacts__btns">
+      <a class="btn" href="#services">Услуги и цены</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="logo__b">BEA<i>U</i>TY</span><span class="logo__p">POINT</span>
+  <p>© 2026 Beauty Point</p>
+</footer>
+
+<div class="fab">
+  <a class="fab__book" href="#services">Услуги и цены</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
